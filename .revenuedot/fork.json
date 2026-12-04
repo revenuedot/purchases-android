@@ -2,7 +2,7 @@
   "note": "Fork of RevenueCat's MIT SDK, maintained by RevenueDot, not affiliated with RevenueCat.",
   "pipeline": "https://github.com/revenuedot/revenuedot/tree/main/scripts/forks",
   "rules": "scripts/forks/rules/purchases-android.json",
-  "rulesSha256": "4e85776c8059c887708618e5ade1a99e3815f390bef7c45e1e1358fce97d4c9a",
+  "rulesSha256": "0d4215a5942b4352a01dac4fdc9884b608313b5907d7518b3d634676b4dbecc6",
   "upstream": {
     "repo": "https://github.com/RevenueCat/purchases-android",
     "mergeBase": "33e392a69034cee770b2ef259371c11dd6d44c71"
